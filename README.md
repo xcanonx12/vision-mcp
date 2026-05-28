@@ -202,5 +202,4 @@ src/vision_mcp/
 
 ## License
 
-MIT-ish — see `LICENSE` if present, otherwise treat as "do what you want, no
-warranty".
+GPL - 3
