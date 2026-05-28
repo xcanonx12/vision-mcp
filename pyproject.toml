@@ -1,0 +1,45 @@
+[project]
+name = "vision-mcp"
+version = "0.1.0"
+description = "Computer-vision MCP server: image ops + VLM OCR"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp",
+    "opencv-python",
+    "numpy",
+    "pillow",
+    "pydantic",
+    "httpx",
+    "openai",
+    "python-magic",
+]
+
+[project.optional-dependencies]
+client = [
+    "langchain>=1.0",
+    "langgraph>=1.0",
+    "langchain-mcp-adapters>=0.2",
+    "langchain-openai>=1.0",
+    "langchain-core>=1.0",
+    "gradio>=5.0",
+    "python-dotenv>=1.0",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+asyncio_mode = "auto"
+markers = [
+    "integration: tests that hit the live llama-server (deselect with -m 'not integration')",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[dependency-groups]
+dev = [
+    "nbformat>=5.10.4",
+]

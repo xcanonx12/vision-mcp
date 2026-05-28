@@ -1,0 +1,8 @@
+mcp
+opencv-python
+numpy
+pillow
+pydantic
+httpx
+openai
+python-magic

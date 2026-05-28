@@ -1,0 +1,13 @@
+.venv/
+.git/
+.gitignore
+.pytest_cache/
+__pycache__/
+*.pyc
+tests/
+docs/
+.claude/
+.env
+README.md
+SPEC_DEV.md
+assets/

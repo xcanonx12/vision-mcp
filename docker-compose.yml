@@ -1,0 +1,9 @@
+services:
+  mcp-server:
+    build: .
+    image: vision-mcp:dev
+    container_name: vision-mcp
+    env_file: .env
+    ports:
+      - "${MCP_PORT:-5005}:5005"
+    restart: unless-stopped
