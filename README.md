@@ -202,4 +202,4 @@ src/vision_mcp/
 
 ## License
 
-GPL - 3
+GNU GENERAL PUBLIC LICENSE
